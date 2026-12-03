@@ -21,7 +21,3 @@ A violin solo, songs and a reading from *Mrs Caudle’s Lecture* followed the sp
 
 The gathering brings together three communities usually encountered in railway history as names on a map or timetable. Here, in a room at Coleford’s New Inn, were the people who worked on the line, the neighbours who depended on it and the hosts who brought them together.
 
-## Newspaper sources
-
-- [*Western Times*, 4 February 1890, p. 5 — Railway supper at Coleford](https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000265%2F18900204&page=5&article=033&stringtohighlight=coleford+railway+supper)
-- [*Western Times*, 7 February 1890, p. 8 — Coleford](https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000265%2F18900207&page=8&article=051&stringtohighlight=coleford)

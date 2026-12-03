@@ -21,6 +21,4 @@ The married team won the tug-of-war against the single team. There was still dan
 
 The report catches a parish event fitted around the farming calendar. The field had to be lent, the races organised and the prizes found. Even then, the hay crop could decide who got the afternoon off.
 
-## Newspaper source
 
-- [*Exeter and Plymouth Gazette*, 16 July 1897, p. 7 — Colebrooke and Coleford races and fête](https://www.findmypast.co.uk/image-viewer?issue=BL%2F0000510%2F18970716&page=7&article=032&stringtohighlight=coleford+races)
