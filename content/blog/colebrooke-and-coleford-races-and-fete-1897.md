@@ -11,7 +11,7 @@ Haymaking kept some people away from the annual Colebrooke and Coleford fête in
 
 ## The people who put on the fête
 
-Mr Brooks lent the field, and the committee included Mr Enderson, J. Lee and Mr Metanlie, along with S. Leyman as secretary and W. Lee as treasurer. F. Maunder started the races, and S. Leyman and W. Lee served as judges. The North Tawton Village Band played in the afternoon and evening. The newspaper put the total prize money at about £10.
+Mr Brook lent the field, and the committee included Mr Enderson, J. Lee and Mr Metanlie, along with S. Leyman as secretary and W. Lee as treasurer. F. Maunder started the races, and S. Leyman and W. Lee served as judges. The North Tawton Village Band played in the afternoon and evening. The newspaper put the total prize money at about £10.
 
 ## Cricket, Charlie and a close finish for the ponies
 
