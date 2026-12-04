@@ -1,5 +1,5 @@
 ---
-title: "Race Day on the Brushford Estate"
+title: "Race Day on the Brushford (Butsford) Estate"
 date: 2026-12-03
 slug: "colebrooke-and-coleford-races-and-fete-1897"
 description: "Horse races, swingboats and a married-versus-single tug-of-war at the 1897 Colebrooke and Coleford fête."
@@ -7,7 +7,7 @@ categories: ["colebrooke", "coleford"]
 tags: ["races", "village life", "newspapers"]
 ---
 
-Haymaking kept some people away from the annual Colebrooke and Coleford fête in July 1897. Those who could leave their work made for a field on the Brushford estate, lent by Mr Brooks. There they found swingboats, music and racing, with some close finishes despite the uneven ground.
+Haymaking kept some people away from the annual Colebrooke and Coleford fête in July 1897. Those who could leave their work made for a field on the Brushford (Butsford) estate, lent by Mr Brooks. There they found swingboats, music and racing, with some close finishes despite the uneven ground.
 
 ## The people who put on the fête
 
